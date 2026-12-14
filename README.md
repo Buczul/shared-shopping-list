@@ -16,3 +16,22 @@ Projekt z aplikacji mobilnych
 - System musi umożliwiać użytkownikowi dobrowolne opuszczenie przypisanego wirtualnego pokoju, co skutkuje utratą dostępu do współdzielonej listy.
 - System musi umożliwiać administratorowi pokoju usunięcie dowolnego przypisanego do niego użytkownika.
 
+**Projektowany system będzie umożliwiał:**
+- Tworzenie wirtualnych pokoi (grup) dla domowników.
+- Dołączanie do współdzielonej przestrzeni za pomocą krótkiego kodu dostępu.
+- Dobrowolne opuszczanie wirtualnego pokoju przez użytkownika.
+- Zarządzanie członkami grupy (usuwanie przypisanych użytkowników z pokoju) przez administratora.
+- Dodawanie produktu przez wpisanie lub podyktowanie nazwy, wybór z podpowiedzi albo zeskanowanie kodu kreskowego.
+- Automatyczne rozpoznawanie i dodawanie produktów na podstawie zdjęć fizycznych opakowań lub odręcznych, papierowych list zakupów z wykorzystaniem sztucznej inteligencji (AI).
+- Automatyczne kategoryzowanie dodawanych produktów w celu uporządkowania listy.
+- Odhaczanie (usuwanie) kupionych produktów jednym kliknięciem.
+- Synchronizację chmurową listy zakupów pomiędzy urządzeniami domowników w czasie rzeczywistym.
+- Przeglądanie ostatnio zapisanej listy i wykreślanie produktów offline oraz automatyczną synchronizację wykreśleń po odzyskaniu połączenia.
+- Identyfikację kodów za pomocą własnej bazy i zewnętrznego API oraz zapis danych podanych przez domownika, gdy oba wyszukania nie pozwolą ustalić produktu.
+
+**Projektowany system nie będzie obejmował:**
+- Modułu finansowego służącego do rozliczania wydatków pomiędzy domownikami.
+- Obsługi płatności mobilnych oraz integracji z zewnętrznymi systemami bankowymi.
+- Automatycznego zamawiania produktów bezpośrednio ze sklepów internetowych (e-commerce).
+- Śledzenia geolokalizacji użytkownika oraz nawigacji wewnątrz alejek sklepowych (np. z wykorzystaniem technologii beacon).
+- Agregowania i wyświetlania gazetek promocyjnych z zewnętrznych sieci handlowych.
